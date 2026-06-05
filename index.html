@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Website Tian and christy </title>
+
+<style>
+body{
+
+    background-image:url("christy.jpg");
+    background-size:cover;
+    background-position:center 30%
+    background-repeat:no-repeat;
+
+    text-align:center;
+    font-family:Arial;
+    color:white;
+}
+h1{
+    font-size:50px;
+}
+
+button{
+    padding:15px;
+    font-size:20px;
+    border:none;
+    border-radius:10px;
+    background:#ff1493;
+    color:white;
+    box-shadow:0 0 20px #ff1493;
+    animation:nyala 2s infinite;
+    font-weight:bold;
+}
+
+button:hover{
+    box-shadow:0 0 20px #ff4d6d;
+}
+
+#love{
+    color:pink;
+    font-size:30px;
+}
+
+@keyframes nyala{
+    0%{box-shadow:0 0 20px #ff1493;}
+    50%{box-shadow:0 0 50px #ff1493;}
+    100%{box-shadow:0 0 20px #ff1493;}
+}
+
+
+
+</style>
+
+</head>
+
+<body>
+
+<h1> Website Tian and christy </h1>
+
+<p>Selamat datang di website saya tian!</p>
+
+<h2 id="jam"></h2>
+
+<h2 id="tanggal"></h2>
+
+<script>
+document.getElementById("tanggal").innerHTML =
+new Date().toLocaleDateString();
+</script>
+
+<h2> Cuaca Hari Ini</h2>
+<p>Cerah 30°C</p>
+
+<h2 id="love"></h2>
+
+<button onclick="loveChristy()">
+Love Christy
+</button>
+
+<button onclick="alert('Halo my bini gwe christy ')">
+Klik disini
+</button>
+
+<script>
+setInterval(function(){
+document.getElementById("jam").innerHTML =
+new Date().toLocaleTimeString();
+},1000);
+</script>
+
+<h2 id="hasil">Klik tombol dadu </h2>
+
+<button onclick="lemparDadu()">
+Lempar Dadu
+</button>
+
+<script>
+function lemparDadu() {
+  let angka = Math.floor(Math.random() * 6) + 1;
+  document.getElementById("hasil").innerHTML =
+  " Hasil: " + angka;
+}
+</script>
+
+<h2> Kucing Tian</h2>
+
+<p id="status">Aku lapar </p>
+
+<button onclick="beriMakan()">
+ Kasih Makan
+</button>
+
+<script>
+function beriMakan() {
+  document.getElementById("status").innerHTML =
+  " Terima kasih, aku kenyang!";
+}
+</script>
+
+<script>
+function loveChristy(){
+    document.getElementById("love").innerHTML =
+    " Aku suka Christy JKT48 ";
+}
+</script>
+
+</body>
